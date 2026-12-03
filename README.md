@@ -56,6 +56,18 @@ git push -u origin main
 
 Use the live filters to check whether sales concentration in a leading country or product persists across multiple months. If it does, review inventory coverage and fulfillment readiness for those high-contribution items and markets. Compare month-to-month sales before shifting marketing or inventory, because the final month in this dataset may be incomplete. The source has no profit or cost fields, so pricing and margin recommendations require additional cost data.
 
+
+## Live Dashboard
+
+[Open the live dashboard](https://online-retail-bi-dashboard-szuokxpqbzwempjwsyqtwc.streamlit.app/)
+
+### Screenshots
+
+![Dashboard screenshot 1](dashboard-screenshot.png)
+
+![Dashboard screenshot 2](dashboard-screenshot-2.png)
+
+
 ## Suggested repository contents
 
 ```text
